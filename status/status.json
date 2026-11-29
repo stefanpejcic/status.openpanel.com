@@ -13,7 +13,7 @@
       "whois_ok": true,
       "ssl_ok": false,
       "http_ok": true,
-      "http_response_time_ms": 219.28900000000002,
+      "http_response_time_ms": 514.15,
       "resolved_ip": "172.67.177.165"
     },
     {
@@ -29,7 +29,7 @@
       "whois_ok": true,
       "ssl_ok": false,
       "http_ok": true,
-      "http_response_time_ms": 410.738,
+      "http_response_time_ms": 427.938,
       "resolved_ip": "172.67.182.109"
     },
     {
@@ -45,8 +45,8 @@
       "whois_ok": true,
       "ssl_ok": false,
       "http_ok": true,
-      "http_response_time_ms": 790.451,
-      "resolved_ip": "172.67.182.109"
+      "http_response_time_ms": 823.1220000000001,
+      "resolved_ip": "104.21.75.224"
     },
     {
       "domain": "my.openpanel.com",
@@ -61,7 +61,7 @@
       "whois_ok": true,
       "ssl_ok": false,
       "http_ok": true,
-      "http_response_time_ms": 1032.908,
+      "http_response_time_ms": 1001.771,
       "resolved_ip": "185.119.90.100"
     },
     {
@@ -77,8 +77,8 @@
       "whois_ok": true,
       "ssl_ok": false,
       "http_ok": true,
-      "http_response_time_ms": 165.909,
-      "resolved_ip": "172.67.177.165"
+      "http_response_time_ms": 178.75,
+      "resolved_ip": "104.21.35.165"
     },
     {
       "domain": "support.openpanel.org",
@@ -93,8 +93,8 @@
       "whois_ok": true,
       "ssl_ok": false,
       "http_ok": true,
-      "http_response_time_ms": 136.09199999999998,
-      "resolved_ip": "104.21.75.224"
+      "http_response_time_ms": 143.52100000000002,
+      "resolved_ip": "172.67.182.109"
     },
     {
       "domain": "preview.openpanel.org",
@@ -109,8 +109,8 @@
       "whois_ok": true,
       "ssl_ok": false,
       "http_ok": true,
-      "http_response_time_ms": 211.975,
-      "resolved_ip": "172.67.182.109"
+      "http_response_time_ms": 228.702,
+      "resolved_ip": "104.21.75.224"
     },
     {
       "domain": "api.openpanel.com",
@@ -125,10 +125,10 @@
       "whois_ok": true,
       "ssl_ok": false,
       "http_ok": true,
-      "http_response_time_ms": 574.35,
+      "http_response_time_ms": 560.535,
       "resolved_ip": "185.119.90.100"
     }
   ],
-  "last_updated": "2026-11-28 19:19:49",
-  "ip_address": "4.154.182.84"
+  "last_updated": "2026-11-29 00:56:32",
+  "ip_address": "20.120.231.242"
 }
